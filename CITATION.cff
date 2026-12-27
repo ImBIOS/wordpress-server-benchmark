@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+type: software
+title: "WordPress Web Server Benchmark: OpenLiteSpeed vs Nginx vs Caddy vs Apache"
+message: >-
+  Please cite this software if you use the benchmark. When quoting results,
+  include a permalink to benchmark/results at the commit you used.
+authors:
+  - given-names: Imamuzzaki
+    family-names: Abu Salam
+    alias: ImBIOS
+abstract: >-
+  A Docker benchmark comparing WordPress on OpenLiteSpeed, Nginx, Caddy
+  and Apache under the same CPU and memory limits. It measures static
+  files and dynamic pages with and without caching.
+repository-code: https://github.com/ImBIOS/wordpress-server-benchmark
+url: https://github.com/ImBIOS/wordpress-server-benchmark
+license: MIT
